@@ -1,0 +1,1 @@
+SEMCOG UrbanSim makes use of a variety of SEMCOG-developed input data, such as synthesized population and households, jobs, land parcels, buildings, zoning/development constraints, transportation networks and zonal travel costs, development events, and so on. 
